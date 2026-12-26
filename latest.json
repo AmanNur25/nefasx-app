@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.1",
-  "file": "NefasX-1.8.1.apk",
-  "bytes": 31066529,
-  "sha256": "cdb37a3443cf32c212ebd2724fcc89e9d3e3b517412fde4716289754ce990330",
+  "versionCode": 12,
+  "versionName": "1.9.0",
+  "file": "NefasX-1.9.0.apk",
+  "bytes": 31160137,
+  "sha256": "66b24ebf68e8c53ab4d9bfaf222916361476cca0a6b89cc7d02e973249f7dcd7",
   "notes": {
-    "en": "Smoother, made for tablets too, and tells you about new versions",
-    "am": "ለስላሳ፣ ለታብሌትም የተመቸ፣ አዲስ ስሪት ሲኖር ይነግርዎታል"
+    "en": "Clearer calls, stays reachable in the background, send apps, tidier settings and Nearby",
+    "am": "የተሻሉ ጥሪዎች፣ ከጀርባም መገኘት፣ መተግበሪያዎችን መላክ፣ የተስተካከሉ ቅንብሮችና አካባቢ"
   }
 }
