@@ -1,0 +1,11 @@
+{
+  "versionCode": 10,
+  "versionName": "1.8.0",
+  "file": "NefasX-1.8.0.apk",
+  "bytes": 31046765,
+  "sha256": "2de5988a22e160e1dbacc15eea648ce6551ba294b23a5dcd5b47f72e1f53d9a5",
+  "notes": {
+    "en": "Check for updates inside the app",
+    "am": "ማዘመኛን በመተግበሪያው ውስጥ መፈለግ"
+  }
+}
