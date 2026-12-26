@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.0",
-  "file": "NefasX-1.8.0.apk",
-  "bytes": 31046765,
-  "sha256": "2de5988a22e160e1dbacc15eea648ce6551ba294b23a5dcd5b47f72e1f53d9a5",
+  "versionCode": 11,
+  "versionName": "1.8.1",
+  "file": "NefasX-1.8.1.apk",
+  "bytes": 31066529,
+  "sha256": "cdb37a3443cf32c212ebd2724fcc89e9d3e3b517412fde4716289754ce990330",
   "notes": {
-    "en": "Check for updates inside the app",
-    "am": "ማዘመኛን በመተግበሪያው ውስጥ መፈለግ"
+    "en": "Smoother, made for tablets too, and tells you about new versions",
+    "am": "ለስላሳ፣ ለታብሌትም የተመቸ፣ አዲስ ስሪት ሲኖር ይነግርዎታል"
   }
 }
