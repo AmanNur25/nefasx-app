@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.0",
-  "file": "NefasX-1.9.0.apk",
-  "bytes": 31160137,
-  "sha256": "66b24ebf68e8c53ab4d9bfaf222916361476cca0a6b89cc7d02e973249f7dcd7",
+  "versionCode": 13,
+  "versionName": "1.10.0",
+  "file": "NefasX-1.10.0.apk",
+  "bytes": 31196349,
+  "sha256": "2faa26bd8633ad3da43aacb64355899a8173eb0f8f48c085f6dc5aa278e5137c",
   "notes": {
-    "en": "Clearer calls, stays reachable in the background, send apps, tidier settings and Nearby",
-    "am": "የተሻሉ ጥሪዎች፣ ከጀርባም መገኘት፣ መተግበሪያዎችን መላክ፣ የተስተካከሉ ቅንብሮችና አካባቢ"
+    "en": "Group video calls, voice calls that connect without Wi-Fi, and new looking menus and windows. Update every phone",
+    "am": "የቡድን ቪዲዮ ጥሪ፣ ያለ Wi-Fi የሚገናኝ የድምፅ ጥሪ፣ አዲስ መልክ ያላቸው ምናሌዎች። ሁሉንም ስልኮች ያዘምኑ"
   }
 }
