@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.10.0",
-  "file": "NefasX-1.10.0.apk",
-  "bytes": 31196349,
-  "sha256": "2faa26bd8633ad3da43aacb64355899a8173eb0f8f48c085f6dc5aa278e5137c",
+  "versionCode": 14,
+  "versionName": "1.11.0",
+  "file": "NefasX-1.11.0.apk",
+  "bytes": 31196973,
+  "sha256": "9bd216dfb14e8fd9cb490bb11a27facd1fbb359963b326fc2912e3da5ba0d0d9",
   "notes": {
-    "en": "Group video calls, voice calls that connect without Wi-Fi, and new looking menus and windows. Update every phone",
-    "am": "የቡድን ቪዲዮ ጥሪ፣ ያለ Wi-Fi የሚገናኝ የድምፅ ጥሪ፣ አዲስ መልክ ያላቸው ምናሌዎች። ሁሉንም ስልኮች ያዘምኑ"
+    "en": "Close phones should show as Relayed less often. Calls and big files can also go through one phone in between. Update every phone, the one in the middle too",
+    "am": "ቅርብ ያሉ ስልኮች በቀጥታ እንዲገናኙ ማስተካከያዎች፣ ጥሪዎችና ትላልቅ ፋይሎች በአንድ መካከለኛ ስልክ በኩልም ይሄዳሉ። መካከለኛውን ጨምሮ ሁሉንም ስልኮች ያዘምኑ"
   }
 }
