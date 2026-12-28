@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.11.0",
-  "file": "NefasX-1.11.0.apk",
-  "bytes": 31196973,
-  "sha256": "9bd216dfb14e8fd9cb490bb11a27facd1fbb359963b326fc2912e3da5ba0d0d9",
+  "versionCode": 15,
+  "versionName": "1.12.0",
+  "file": "NefasX-1.12.0.apk",
+  "bytes": 31221989,
+  "sha256": "0b1870581505a5872d789e24df15a8aa3204386e54d05b4234a424c14efc4213",
   "notes": {
-    "en": "Close phones should show as Relayed less often. Calls and big files can also go through one phone in between. Update every phone, the one in the middle too",
-    "am": "ቅርብ ያሉ ስልኮች በቀጥታ እንዲገናኙ ማስተካከያዎች፣ ጥሪዎችና ትላልቅ ፋይሎች በአንድ መካከለኛ ስልክ በኩልም ይሄዳሉ። መካከለኛውን ጨምሮ ሁሉንም ስልኮች ያዘምኑ"
+    "en": "Group voice calls, signal bars and talking time in calls, and a Connect directly button. Update every phone",
+    "am": "የቡድን የድምፅ ጥሪ፣ በጥሪ ውስጥ የሲግናል ምልክትና የንግግር ጊዜ፣ እና በቀጥታ ይገናኙ አዝራር። ሁሉንም ስልኮች ያዘምኑ"
   }
 }

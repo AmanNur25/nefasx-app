@@ -2,7 +2,7 @@
 
 Chat, call and share files with phones nearby, without internet. For phones and tablets with Android 8 or newer.
 
-**[Download NefasX 1.11.0](https://github.com/AmanNur25/nefasx-app/raw/main/NefasX-1.11.0.apk)** (30 MB)
+**[Download NefasX 1.12.0](https://github.com/AmanNur25/nefasx-app/raw/main/NefasX-1.12.0.apk)** (30 MB)
 
 1. Open the file on your phone.
 2. If Android asks, allow your browser to install apps.
